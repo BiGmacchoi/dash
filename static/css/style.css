@@ -6,6 +6,8 @@
   --panel: #f6f7f9;
   --accent: #2f6fb3;
   --ours: #eaf2fb;
+  
+  --py-k: #a626a4; --py-s: #50a14f; --py-n: #986801; --py-f: #4078f2; --py-c: #a0a1a7;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -16,6 +18,7 @@
     --panel: #1c1f24;
     --accent: #6fa8e6;
     --ours: #1d2a38;
+    --py-k: #c678dd; --py-s: #98c379; --py-n: #d19a66; --py-f: #61afef; --py-c: #7f848e;
     color-scheme: dark;
   }
 }
@@ -27,6 +30,7 @@
   --panel: #1c1f24;
   --accent: #6fa8e6;
   --ours: #1d2a38;
+  --py-k: #c678dd; --py-s: #98c379; --py-n: #d19a66; --py-f: #61afef; --py-c: #7f848e;
   color-scheme: dark;
 }
 
@@ -278,6 +282,46 @@ p.fig-note { margin: 12px 0 0; font-size: 13px; line-height: 1.45; color: var(--
 
 .viewers model-viewer, .viewers canvas.live { height: auto; aspect-ratio: 348 / 460; }
 .viewers.v4 model-viewer { aspect-ratio: 258 / 460; }
+
+.wlog { margin-top: 16px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--panel); }
+.wlog-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap;
+            padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.wlog-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.wlog-tabs button {
+  font: inherit; font-size: 13px; font-weight: 500; padding: 5px 14px; border-radius: 999px; cursor: pointer;
+  white-space: nowrap;
+  border: 1px solid var(--line); background: var(--bg); color: var(--fg);
+}
+.wlog-tabs button[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.wlog-tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wlog-sum { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.wlog-pane { height: 360px; overflow: auto; margin: 0; padding: 12px 14px;
+             font: 12px/1.55 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--fg);
+             font-variant-ligatures: none; }      
+.wlog-code { white-space: pre; }               
+.py-k { color: var(--py-k); } .py-s { color: var(--py-s); } .py-n { color: var(--py-n); }
+.py-f { color: var(--py-f); } .py-c { color: var(--py-c); font-style: italic; }
+
+.wlog-report { font: 14px/1.6 Inter, system-ui, sans-serif; }
+.wlog-report p, .wlog-report ul, .wlog-report table { margin: 0 0 12px; }
+.wlog-report ul { padding-left: 20px; }
+.wlog-report li { margin: 2px 0; }
+.wlog-report code { font: 12.5px "JetBrains Mono", ui-monospace, monospace; font-variant-ligatures: none; }
+.wlog-report table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.wlog-report th, .wlog-report td { padding: 4px 12px; border-bottom: 1px solid var(--line); text-align: right; }
+.wlog-report th:first-child, .wlog-report td:first-child { text-align: left; }
+.wlog-pane[hidden] { display: none; }
+.wlog-prompt { white-space: pre-wrap; }
+
+.wlog-row { display: grid; grid-template-columns: 5.2em 5.6em minmax(0, 1fr); gap: 0 8px; cursor: pointer; }
+.wlog-row > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wlog-row.open > span:last-child { white-space: pre-wrap; overflow-wrap: anywhere; }
+.wlog-row:hover { background: color-mix(in srgb, var(--fg) 6%, transparent); }
+.wlog-t { color: var(--muted); font-variant-numeric: tabular-nums; }
+.wlog-k { font-weight: 600; }
+.wlog-k.READ { color: #5b8fc7; } .wlog-k.EDIT { color: #d08a2e; } .wlog-k.RENDER { color: #3f9e6a; }
+.wlog-k.EVAL { color: #9a6fd0; } .wlog-k.TEXT { color: var(--fg); } .wlog-k.BLOCK, .wlog-k.ERR { color: #d1584a; }
+.wlog-k.TOOL, .wlog-k.WRITE { color: var(--muted); }
 
 [data-fit].fitted { overflow-x: clip; }
 [data-fit].fitted > * { transform-origin: 0 0; }

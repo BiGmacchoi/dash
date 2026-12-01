@@ -18,7 +18,7 @@
   <meta name="twitter:image" content="static/img/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/css/style.css">
   <script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 </head>
@@ -232,6 +232,21 @@
       <div class="pane"><div class="pane-label">Edited + refit 10k</div>
         <model-viewer data-k="refit" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
                       exposure="1.0" environment-image="neutral"></model-viewer></div>
+    </div>
+    <div class="wlog" id="wlog">
+      <div class="wlog-bar">
+        <div class="wlog-tabs" role="tablist" aria-label="Agent log, prompt, dash.py and final report">
+          <button type="button" role="tab" aria-selected="true" data-tab="log">Agent log (Claude Opus 5.5)</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="prompt">Prompt</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="code">dash.py</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="report">Final report</button>
+        </div>
+        <span class="wlog-sum" id="wlog-sum"></span>
+      </div>
+      <div class="wlog-pane wlog-log" id="wlog-log" role="tabpanel"></div>
+      <pre class="wlog-pane wlog-prompt" id="wlog-prompt" role="tabpanel" hidden></pre>
+      <pre class="wlog-pane wlog-code" id="wlog-code" role="tabpanel" hidden></pre>
+      <div class="wlog-pane wlog-report" id="wlog-report" role="tabpanel" hidden></div>
     </div>
   </section>
 

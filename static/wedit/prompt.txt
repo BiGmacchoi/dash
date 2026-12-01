@@ -1,0 +1,76 @@
+DASH Weight-Space Editing
+
+A DASH model is a CSG tree whose internal nodes are union / difference / intersection operations
+(each with a temperature tau) and whose leaves are convex bodies, each the intersection of
+half-spaces n . x <= o (with a body tau and scale). The tree and all its parameters are stored in
+one json file.
+
+Goal
+----
+The final DASH trees of mannequin and mannequin-devil (V-HACD) have lost fine details of the
+target shape. Recover these details by editing the trees directly, without any gradient-based
+optimization. You are free to add new convex bodies and to remove existing ones, solids and
+voids alike.
+Success is judged by the renders: the edited tree should look like the GT, with the lost details
+visibly restored. IoU and Chamfer are global averages that barely move for a small detail, so do
+not rely on them.
+The details matter more than the number of parameters (3 x planes + operation taus + 2 x bodies,
+as eval.sh counts them): use as many planes and bodies as a detail needs to look like the GT. Only
+avoid adding parameters for nothing, that is, planes and bodies that do not bring the shape
+closer to the GT.
+
+Files
+-----
+Working directory: dash_weight_editing/
+Trees to edit (copies of the final trees, already prepared):
+  mannequin.json
+  mannequin-devil.json
+How a tree json becomes its SDF (read-only):
+  dash.py
+Do not open, list or search any other file.
+
+Evaluation and rendering
+------------------------
+The only commands you may run:
+  bash eval.sh
+    No arguments. Evaluates mannequin.json and mannequin-devil.json (planes, params, IoU,
+    Chamfer-L1; ODC 512 mesh, 1M-point IoU), appends one row per tree to eval.tsv, and writes the
+    mesh of each tree to OBJ_odc512.ply. Use only the first five columns of eval.tsv.
+  bash render.sh OBJ EX EY EZ CX CY CZ [UX UY UZ]
+    Renders GT | edited | depth error of OBJ with the camera at (EX, EY, EZ) looking at
+    (CX, CY, CZ), up (UX, UY, UZ) (default: the up vector of the paper figure view). Coordinates
+    are in the DASH frame of the json files: the GT mesh centred at its centroid and scaled so that
+    its farthest vertex is at distance 3. The edited panel is the OBJ_odc512.ply of the last
+    eval.sh run, so run eval.sh after every edit before rendering. The depth error panel colours
+    each pixel by (depth of the edited surface - depth of the GT surface) along its ray, clipped to
+    +-0.1 in DASH units: red = the edited surface is in front of the GT (extra material), blue = it
+    is behind the GT (missing material); a pixel covered by only one of the two surfaces is drawn at
+    the end of the scale. Output:
+    OBJ_render_<EX>_<EY>_<EZ>_<CX>_<CY>_<CZ>.png in the working directory (three 800 x 800 panels).
+    Examples, the views of the paper figure:
+      bash render.sh mannequin 3.52 -6.42 3.22 0 0 0
+      bash render.sh mannequin-devil 4.22 -6.72 1.00 0 0 0
+
+Rules
+-----
+- Work autonomously until both trees are done. Do not ask the user anything and do not stop to
+  wait for input. If a command fails or an edit does not work, record it in the edit log and
+  continue with the next edit. There is no time limit; take as long as it needs.
+- Do not stop while any part of the edited tree differs from the GT in a render. Before you
+  stop, render the GT and the edited tree from at least the front, both sides, the back, the top
+  and the paper view, plus a close-up of every distinct part and feature of the GT shape (find
+  them yourself in the GT renders). List every difference you can see in those renders.
+  Each listed difference must be fixed, or recorded in the edit log with the edits tried on it.
+  Only then give the final summary, with the final list of remaining differences and the edits
+  tried on each.
+- Edit only the json files in the working directory. Do not write code: no new scripts, no
+  programs, no other commands than the two above.
+- Every edit is decided by your own analysis of the tree, the reference files and the renders,
+  and is written into the json by hand.
+- No gradient-based optimization of any kind.
+- Use the depth error panel to find where the edited tree differs from the GT and by how much, and
+  to check whether an edit reduced the error where it was aimed without adding error elsewhere.
+- Keep or revert an edit by comparing its renders with the GT from several views. IoU and Chamfer
+  only serve to catch an edit that damages the rest of the shape; never use them to choose values.
+- Keep a log of every edit in OBJ_edit_log.json:
+  what was changed, why, what the renders showed, and the params / IoU / Chamfer before -> after.

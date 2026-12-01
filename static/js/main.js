@@ -735,6 +735,71 @@ document.querySelectorAll(".vplayer.sim").forEach((box => player(box, {
             wsync = false;
         }));
     }
+    const wlog = document.getElementById("wlog");
+    const wtabs = [ ...wlog.querySelectorAll(".wlog-tabs button") ];
+    const wpanes = {
+        log: document.getElementById("wlog-log"),
+        prompt: document.getElementById("wlog-prompt"),
+        code: document.getElementById("wlog-code"),
+        report: document.getElementById("wlog-report")
+    };
+    const wsum = document.getElementById("wlog-sum");
+    wtabs.forEach((b => b.addEventListener("click", (() => {
+        wtabs.forEach((t => t.setAttribute("aria-selected", String(t === b))));
+        for (const [k, p] of Object.entries(wpanes)) p.hidden = k !== b.dataset.tab;
+        wsum.hidden = b.dataset.tab !== "log";
+    }))));
+    const hms = s => `${Math.floor(s / 3600)}:${String(Math.floor(s / 60) % 60).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+    const PYKW = new Set([ "False", "None", "True", "and", "as", "assert", "break", "class", "continue", "def", "del", "elif", "else", "except", "finally", "for", "from", "if", "import", "in", "is", "lambda", "not", "or", "pass", "raise", "return", "try", "while", "with", "yield" ]);
+    const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    function pyHighlight(src) {
+        const re = /(#[^\n]*)|('''[\s\S]*?'''|"""[\s\S]*?"""|'(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*")|\b(\d+\.?\d*(?:e-?\d+)?)\b|\b([A-Za-z_]\w*)\b/g;
+        let out = "", last = 0, m, afterDef = false;
+        while (m = re.exec(src)) {
+            out += esc(src.slice(last, m.index));
+            last = re.lastIndex;
+            const [t, com, str, num, word] = m;
+            let cls = com ? "c" : str ? "s" : num ? "n" : null;
+            if (word) cls = afterDef ? "f" : PYKW.has(word) ? "k" : null;
+            afterDef = word === "def" || word === "class";
+            out += cls ? `<span class="py-${cls}">${esc(t)}</span>` : esc(t);
+        }
+        return out + esc(src.slice(last));
+    }
+    new IntersectionObserver((([e], o) => {
+        if (!e.isIntersecting) return;
+        o.disconnect();
+        fetch("static/wedit/prompt.txt").then((r => r.text())).then((t => {
+            wpanes.prompt.textContent = t;
+        }));
+        fetch("static/wedit/dash.py").then((r => r.text())).then((t => {
+            wpanes.code.innerHTML = pyHighlight(t);
+        }));
+        fetch("static/wedit/report.html").then((r => r.text())).then((t => {
+            wpanes.report.innerHTML = t;
+        }));
+        fetch("static/wedit/log.json").then((r => r.json())).then((({end: end, rows: rows}) => {
+            const n = k => rows.filter((r => r.k === k)).length;
+            wsum.textContent = `${hms(end)} · ${rows.length} steps · ${n("RENDER")} renders · ${n("EDIT")} edits`;
+            const frag = document.createDocumentFragment();
+            for (const r of rows) {
+                const row = document.createElement("div");
+                row.className = "wlog-row";
+                const t = document.createElement("span"), k = document.createElement("span"), s = document.createElement("span");
+                t.className = "wlog-t";
+                t.textContent = hms(r.t);
+                k.className = `wlog-k ${r.k}`;
+                k.textContent = r.k;
+                s.textContent = r.s;
+                row.append(t, k, s);
+                row.addEventListener("click", (() => row.classList.toggle("open")));
+                frag.appendChild(row);
+            }
+            wpanes.log.appendChild(frag);
+        }));
+    }), {
+        rootMargin: "800px 0px"
+    }).observe(wlog);
     fetch("static/wedit/cameras.json").then((r => r.json())).then((c => {
         wcams = c;
     })).catch((e => console.error("wedit cameras.json not loaded:", e))).finally((() => wshow(0)));
