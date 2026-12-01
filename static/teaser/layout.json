@@ -1,0 +1,710 @@
+{
+ "w": 4536,
+ "h": 2160,
+ "sprites": [
+  {
+   "key": "vhacd__octopus",
+   "file": "vhacd__octopus.webp",
+   "x": 1660,
+   "y": 640,
+   "w": 1214,
+   "h": 879
+  },
+  {
+   "key": "toys4k__crab",
+   "file": "toys4k__crab.webp",
+   "x": 2588,
+   "y": 636,
+   "w": 587,
+   "h": 728
+  },
+  {
+   "key": "vhacd__elephant",
+   "file": "vhacd__elephant.webp",
+   "x": 1520,
+   "y": 512,
+   "w": 597,
+   "h": 653
+  },
+  {
+   "key": "vhacd__casting",
+   "file": "vhacd__casting.webp",
+   "x": 1108,
+   "y": 972,
+   "w": 573,
+   "h": 527
+  },
+  {
+   "key": "oakink__nikon_d610_camera",
+   "file": "oakink__nikon_d610_camera.webp",
+   "x": 1556,
+   "y": 1224,
+   "w": 564,
+   "h": 561
+  },
+  {
+   "key": "vhacd__dancer2",
+   "file": "vhacd__dancer2.webp",
+   "x": 2876,
+   "y": 452,
+   "w": 612,
+   "h": 1349
+  },
+  {
+   "key": "vhacd__Hand1",
+   "file": "vhacd__Hand1.webp",
+   "x": 1112,
+   "y": 500,
+   "w": 426,
+   "h": 623
+  },
+  {
+   "key": "vhacd__venus",
+   "file": "vhacd__venus.webp",
+   "x": 2732,
+   "y": 1204,
+   "w": 383,
+   "h": 608
+  },
+  {
+   "key": "vhacd__genus3",
+   "file": "vhacd__genus3.webp",
+   "x": 1916,
+   "y": 372,
+   "w": 423,
+   "h": 476
+  },
+  {
+   "key": "vhacd__hornbug",
+   "file": "vhacd__hornbug.webp",
+   "x": 2092,
+   "y": 1300,
+   "w": 612,
+   "h": 611
+  },
+  {
+   "key": "toys4k__bicycle",
+   "file": "toys4k__bicycle.webp",
+   "x": 3308,
+   "y": 716,
+   "w": 632,
+   "h": 634
+  },
+  {
+   "key": "oakink__contactpose_gamecontroller",
+   "file": "oakink__contactpose_gamecontroller.webp",
+   "x": 2328,
+   "y": 420,
+   "w": 449,
+   "h": 351
+  },
+  {
+   "key": "oakink2__O02@0013@00005",
+   "file": "oakink2__O02_0013_00005.webp",
+   "x": 740,
+   "y": 876,
+   "w": 425,
+   "h": 452
+  },
+  {
+   "key": "vhacd__hero",
+   "file": "vhacd__hero.webp",
+   "x": 2732,
+   "y": 172,
+   "w": 437,
+   "h": 673
+  },
+  {
+   "key": "dexycb__051_large_clamp",
+   "file": "dexycb__051_large_clamp.webp",
+   "x": 648,
+   "y": 692,
+   "w": 520,
+   "h": 344
+  },
+  {
+   "key": "vhacd__helix",
+   "file": "vhacd__helix.webp",
+   "x": 1320,
+   "y": 1380,
+   "w": 407,
+   "h": 599
+  },
+  {
+   "key": "vhacd__crank",
+   "file": "vhacd__crank.webp",
+   "x": 940,
+   "y": 1288,
+   "w": 382,
+   "h": 373
+  },
+  {
+   "key": "oakink__mug_s005",
+   "file": "oakink__mug_s005.webp",
+   "x": 1380,
+   "y": 288,
+   "w": 333,
+   "h": 378
+  },
+  {
+   "key": "vhacd__Teapot",
+   "file": "vhacd__Teapot.webp",
+   "x": 3252,
+   "y": 476,
+   "w": 408,
+   "h": 283
+  },
+  {
+   "key": "toys4k__cat",
+   "file": "toys4k__cat.webp",
+   "x": 1700,
+   "y": 120,
+   "w": 439,
+   "h": 463
+  },
+  {
+   "key": "vhacd__camel",
+   "file": "vhacd__camel.webp",
+   "x": 3352,
+   "y": 1300,
+   "w": 467,
+   "h": 471
+  },
+  {
+   "key": "vhacd__feline",
+   "file": "vhacd__feline.webp",
+   "x": 3000,
+   "y": 1460,
+   "w": 407,
+   "h": 439
+  },
+  {
+   "key": "toys4k__grapes",
+   "file": "toys4k__grapes.webp",
+   "x": 624,
+   "y": 1188,
+   "w": 354,
+   "h": 428
+  },
+  {
+   "key": "oakink__contactpose_headphones",
+   "file": "oakink__contactpose_headphones.webp",
+   "x": 2516,
+   "y": 68,
+   "w": 369,
+   "h": 458
+  },
+  {
+   "key": "oakink__mug_s004",
+   "file": "oakink__mug_s004.webp",
+   "x": 2156,
+   "y": 172,
+   "w": 360,
+   "h": 305
+  },
+  {
+   "key": "toys4k__bowl",
+   "file": "toys4k__bowl.webp",
+   "x": 1636,
+   "y": 1684,
+   "w": 421,
+   "h": 250
+  },
+  {
+   "key": "vhacd__Sketched-Brunnen",
+   "file": "vhacd__Sketched-Brunnen.webp",
+   "x": 868,
+   "y": 264,
+   "w": 383,
+   "h": 496
+  },
+  {
+   "key": "dexycb__037_scissors",
+   "file": "dexycb__037_scissors.webp",
+   "x": 324,
+   "y": 500,
+   "w": 603,
+   "h": 611
+  },
+  {
+   "key": "dexycb__035_power_drill",
+   "file": "dexycb__035_power_drill.webp",
+   "x": 3776,
+   "y": 688,
+   "w": 371,
+   "h": 407
+  },
+  {
+   "key": "toys4k__dog",
+   "file": "toys4k__dog.webp",
+   "x": 2508,
+   "y": 1660,
+   "w": 385,
+   "h": 468
+  },
+  {
+   "key": "toys4k__fox",
+   "file": "toys4k__fox.webp",
+   "x": 3852,
+   "y": 972,
+   "w": 380,
+   "h": 480
+  },
+  {
+   "key": "toys4k__monkey",
+   "file": "toys4k__monkey.webp",
+   "x": 316,
+   "y": 1052,
+   "w": 360,
+   "h": 594
+  },
+  {
+   "key": "oakink__contactpose_eyeglasses",
+   "file": "oakink__contactpose_eyeglasses.webp",
+   "x": 708,
+   "y": 1616,
+   "w": 670,
+   "h": 364
+  },
+  {
+   "key": "vhacd__horse",
+   "file": "vhacd__horse.webp",
+   "x": 2048,
+   "y": 1708,
+   "w": 478,
+   "h": 418
+  },
+  {
+   "key": "toys4k__giraffe",
+   "file": "toys4k__giraffe.webp",
+   "x": 3400,
+   "y": 176,
+   "w": 441,
+   "h": 603
+  },
+  {
+   "key": "vhacd__maneki-neko",
+   "file": "vhacd__maneki-neko.webp",
+   "x": 3096,
+   "y": 160,
+   "w": 249,
+   "h": 359
+  },
+  {
+   "key": "vhacd__homer",
+   "file": "vhacd__homer.webp",
+   "x": 1140,
+   "y": 48,
+   "w": 347,
+   "h": 483
+  },
+  {
+   "key": "vhacd__greek_sculpture",
+   "file": "vhacd__greek_sculpture.webp",
+   "x": 212,
+   "y": 820,
+   "w": 237,
+   "h": 490
+  },
+  {
+   "key": "oakink__contactpose_camera",
+   "file": "oakink__contactpose_camera.webp",
+   "x": 3792,
+   "y": 1404,
+   "w": 303,
+   "h": 295
+  },
+  {
+   "key": "vhacd__bunny",
+   "file": "vhacd__bunny.webp",
+   "x": 2892,
+   "y": 1772,
+   "w": 299,
+   "h": 349
+  },
+  {
+   "key": "oakink__mug_s010",
+   "file": "oakink__mug_s010.webp",
+   "x": 672,
+   "y": 280,
+   "w": 337,
+   "h": 297
+  },
+  {
+   "key": "vhacd__cow2",
+   "file": "vhacd__cow2.webp",
+   "x": 4056,
+   "y": 932,
+   "w": 389,
+   "h": 293
+  },
+  {
+   "key": "toys4k__shark",
+   "file": "toys4k__shark.webp",
+   "x": 84,
+   "y": 588,
+   "w": 503,
+   "h": 298
+  },
+  {
+   "key": "toys4k__glass",
+   "file": "toys4k__glass.webp",
+   "x": 4032,
+   "y": 552,
+   "w": 289,
+   "h": 404
+  },
+  {
+   "key": "vhacd__cup",
+   "file": "vhacd__cup.webp",
+   "x": 1912,
+   "y": 1892,
+   "w": 243,
+   "h": 255
+  },
+  {
+   "key": "oakink__contactpose_binoculars",
+   "file": "oakink__contactpose_binoculars.webp",
+   "x": 1384,
+   "y": 44,
+   "w": 377,
+   "h": 276
+  },
+  {
+   "key": "oakink2__O02@0201@00001",
+   "file": "oakink2__O02_0201_00001.webp",
+   "x": 3784,
+   "y": 88,
+   "w": 432,
+   "h": 586
+  },
+  {
+   "key": "oakink2__O02@0048@00001",
+   "file": "oakink2__O02_0048_00001.webp",
+   "x": 4168,
+   "y": 1172,
+   "w": 316,
+   "h": 419
+  },
+  {
+   "key": "toys4k__bread",
+   "file": "toys4k__bread.webp",
+   "x": 388,
+   "y": 364,
+   "w": 325,
+   "h": 301
+  },
+  {
+   "key": "vhacd__chair",
+   "file": "vhacd__chair.webp",
+   "x": 52,
+   "y": 764,
+   "w": 234,
+   "h": 463
+  },
+  {
+   "key": "oakink__stanley_pincer",
+   "file": "oakink__stanley_pincer.webp",
+   "x": 516,
+   "y": 1456,
+   "w": 212,
+   "h": 588
+  },
+  {
+   "key": "toys4k__chess_piece",
+   "file": "toys4k__chess_piece.webp",
+   "x": 3304,
+   "y": 1740,
+   "w": 261,
+   "h": 408
+  },
+  {
+   "key": "toys4k__panda",
+   "file": "toys4k__panda.webp",
+   "x": 3592,
+   "y": 1700,
+   "w": 320,
+   "h": 279
+  },
+  {
+   "key": "vhacd__mannequin-devil",
+   "file": "vhacd__mannequin-devil.webp",
+   "x": 1168,
+   "y": 1804,
+   "w": 228,
+   "h": 315
+  },
+  {
+   "key": "oakink2__O02@0204@00001",
+   "file": "oakink2__O02_0204_00001.webp",
+   "x": 872,
+   "y": 44,
+   "w": 380,
+   "h": 292
+  },
+  {
+   "key": "vhacd__rocker-arm",
+   "file": "vhacd__rocker-arm.webp",
+   "x": 1556,
+   "y": 1912,
+   "w": 369,
+   "h": 235
+  },
+  {
+   "key": "vhacd__screwdriver",
+   "file": "vhacd__screwdriver.webp",
+   "x": 4244,
+   "y": 412,
+   "w": 256,
+   "h": 528
+  },
+  {
+   "key": "vhacd__eight",
+   "file": "vhacd__eight.webp",
+   "x": 44,
+   "y": 1436,
+   "w": 366,
+   "h": 276
+  },
+  {
+   "key": "oakink__bottle_s002",
+   "file": "oakink__bottle_s002.webp",
+   "x": 3896,
+   "y": 256,
+   "w": 255,
+   "h": 335
+  },
+  {
+   "key": "vhacd__moaimoai",
+   "file": "vhacd__moaimoai.webp",
+   "x": 3612,
+   "y": 60,
+   "w": 185,
+   "h": 346
+  },
+  {
+   "key": "oakink__contactpose_wineglass",
+   "file": "oakink__contactpose_wineglass.webp",
+   "x": 4036,
+   "y": 1564,
+   "w": 217,
+   "h": 351
+  },
+  {
+   "key": "oakink__stanley_wrench",
+   "file": "oakink__stanley_wrench.webp",
+   "x": 2100,
+   "y": 24,
+   "w": 523,
+   "h": 186
+  },
+  {
+   "key": "vhacd__sledge",
+   "file": "vhacd__sledge.webp",
+   "x": 232,
+   "y": 1624,
+   "w": 295,
+   "h": 256
+  },
+  {
+   "key": "vhacd__sword",
+   "file": "vhacd__sword.webp",
+   "x": 4244,
+   "y": 1408,
+   "w": 206,
+   "h": 465
+  },
+  {
+   "key": "vhacd__foot",
+   "file": "vhacd__foot.webp",
+   "x": 756,
+   "y": 1856,
+   "w": 366,
+   "h": 272
+  },
+  {
+   "key": "oakink__dispenser5",
+   "file": "oakink__dispenser5.webp",
+   "x": 212,
+   "y": 264,
+   "w": 207,
+   "h": 346
+  },
+  {
+   "key": "vhacd__block",
+   "file": "vhacd__block.webp",
+   "x": 28,
+   "y": 1288,
+   "w": 276,
+   "h": 200
+  },
+  {
+   "key": "dexycb__011_banana",
+   "file": "dexycb__011_banana.webp",
+   "x": 2816,
+   "y": 12,
+   "w": 447,
+   "h": 165
+  },
+  {
+   "key": "dexycb__006_mustard_bottle",
+   "file": "dexycb__006_mustard_bottle.webp",
+   "x": 4348,
+   "y": 664,
+   "w": 169,
+   "h": 305
+  },
+  {
+   "key": "oakink__contactpose_knife",
+   "file": "oakink__contactpose_knife.webp",
+   "x": 12,
+   "y": 440,
+   "w": 65,
+   "h": 536
+  },
+  {
+   "key": "dexycb__021_bleach_cleanser",
+   "file": "dexycb__021_bleach_cleanser.webp",
+   "x": 3916,
+   "y": 1708,
+   "w": 145,
+   "h": 390
+  },
+  {
+   "key": "oakink2__O02@0206@00002",
+   "file": "oakink2__O02_0206_00002.webp",
+   "x": 512,
+   "y": 68,
+   "w": 210,
+   "h": 296
+  },
+  {
+   "key": "toys4k__hammer",
+   "file": "toys4k__hammer.webp",
+   "x": 4124,
+   "y": 28,
+   "w": 234,
+   "h": 526
+  },
+  {
+   "key": "vhacd__torus",
+   "file": "vhacd__torus.webp",
+   "x": 3364,
+   "y": 1116,
+   "w": 219,
+   "h": 177
+  },
+  {
+   "key": "vhacd__table",
+   "file": "vhacd__table.webp",
+   "x": 3268,
+   "y": 48,
+   "w": 373,
+   "h": 265
+  },
+  {
+   "key": "oakink__contactpose_flashlight",
+   "file": "oakink__contactpose_flashlight.webp",
+   "x": 36,
+   "y": 1628,
+   "w": 259,
+   "h": 262
+  },
+  {
+   "key": "vhacd__tube1",
+   "file": "vhacd__tube1.webp",
+   "x": 1948,
+   "y": 1012,
+   "w": 106,
+   "h": 110
+  },
+  {
+   "key": "vhacd__pig",
+   "file": "vhacd__pig.webp",
+   "x": 3500,
+   "y": 1920,
+   "w": 290,
+   "h": 210
+  },
+  {
+   "key": "vhacd__rabbit",
+   "file": "vhacd__rabbit.webp",
+   "x": 68,
+   "y": 156,
+   "w": 134,
+   "h": 378
+  },
+  {
+   "key": "vhacd__squirrel",
+   "file": "vhacd__squirrel.webp",
+   "x": 4284,
+   "y": 100,
+   "w": 185,
+   "h": 296
+  },
+  {
+   "key": "oakink2__O02@0044@00002",
+   "file": "oakink2__O02_0044_00002.webp",
+   "x": 156,
+   "y": 1840,
+   "w": 343,
+   "h": 222
+  },
+  {
+   "key": "oakink__bottle26",
+   "file": "oakink__bottle26.webp",
+   "x": 4160,
+   "y": 1812,
+   "w": 174,
+   "h": 314
+  },
+  {
+   "key": "oakink2__O02@0200@00001",
+   "file": "oakink2__O02_0200_00001.webp",
+   "x": 4416,
+   "y": 1452,
+   "w": 108,
+   "h": 538
+  },
+  {
+   "key": "vhacd__dilo",
+   "file": "vhacd__dilo.webp",
+   "x": 116,
+   "y": 20,
+   "w": 456,
+   "h": 235
+  },
+  {
+   "key": "vhacd__elk",
+   "file": "vhacd__elk.webp",
+   "x": 684,
+   "y": 32,
+   "w": 199,
+   "h": 225
+  },
+  {
+   "key": "vhacd__dino",
+   "file": "vhacd__dino.webp",
+   "x": 60,
+   "y": 1900,
+   "w": 234,
+   "h": 247
+  },
+  {
+   "key": "oakink__037_scissors",
+   "file": "oakink__037_scissors.webp",
+   "x": 3004,
+   "y": 596,
+   "w": 210,
+   "h": 386
+  },
+  {
+   "key": "oakink__contactpose_scissors",
+   "file": "oakink__contactpose_scissors.webp",
+   "x": 3368,
+   "y": 320,
+   "w": 197,
+   "h": 227
+  }
+ ]
+}

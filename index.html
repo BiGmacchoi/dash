@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<!-- Made by Jiyeop Kim -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DASH: Compact CSG Abstraction of 3D Shapes</title>
+  <link rel="icon" type="image/svg+xml" href="static/img/favicon.svg">
+  <meta name="description" content="DASH (Differentiable Assembly of Smooth Half-spaces): a CSG representation that combines convex bodies of learnable half-spaces with smooth Boolean operators.">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DASH: Compact CSG Abstraction of 3D Shapes with Differentiable Half-Space Primitives">
+  <meta property="og:description" content="A CSG representation that combines convex bodies of learnable half-spaces with smooth Boolean operators.">
+  <meta property="og:image" content="static/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="static/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">DASH &middot; Differentiable Assembly of Smooth Half-spaces</p>
+    <h1>Compact CSG Abstraction of 3D Shapes<br>with Differentiable Half-Space Primitives</h1>
+    <p class="authors"><span><a href="https://kimjy99.github.io">Jiyeop Kim</a><sup>*</sup></span><span>Byeonggyeol Choi<sup>*</sup></span><span>Jongwoo Lim<sup>†</sup></span></p>
+    <p class="affil">Seoul National University</p>
+    <p class="author-notes"><span><sup>*</sup>Equal contribution</span><span><sup>†</sup>Corresponding author</span></p>
+    <nav class="links">
+      
+      <a class="btn" href="#" aria-disabled="true"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8423 0a1.0037 1.0037 0 0 0-.922.6078c-.1536.3687-.0438.6275.2938 1.1113l6.9185 8.3597-1.0223 1.1058a1.0393 1.0393 0 0 0 .003 1.4229l1.2292 1.3135-5.4391 6.4444c-.2803.299-.4538.823-.2971 1.1986a1.0253 1.0253 0 0 0 .9585.635.9133.9133 0 0 0 .6891-.3405l5.783-6.126 7.4902 8.0051a.8527.8527 0 0 0 .6835.2597.9575.9575 0 0 0 .8777-.6138c.1577-.377-.017-.7502-.306-1.1407l-7.0518-8.3418 1.0632-1.13a.9626.9626 0 0 0 .0089-1.3165L4.6336.4639s-.3733-.4535-.768-.463zm0 .272h.0166c.2179.0052.4874.2715.5644.3639l.005.006.0052.0055 10.169 10.9905a.6915.6915 0 0 1-.0072.945l-1.0666 1.133-1.4982-1.7724-8.5994-10.39c-.3286-.472-.352-.6183-.2592-.841a.7307.7307 0 0 1 .6704-.4401Zm14.341 1.5701a.877.877 0 0 0-.6554.2418l-5.6962 6.1584 1.6944 1.8319 5.3089-6.5138c.3251-.4335.479-.6603.3247-1.0292a1.1205 1.1205 0 0 0-.9763-.689zm-7.6557 12.2823 1.3186 1.4135-5.7864 6.1295a.6494.6494 0 0 1-.4959.26.7516.7516 0 0 1-.706-.4669c-.1119-.2682.0359-.6864.2442-.9083l.0051-.0055.0047-.0055z"/></svg>Paper</a>
+      <a class="btn" href="#" aria-disabled="true"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <figure class="teaser">
+      <div class="teaser-int" id="teaser-int" role="img" aria-label="Shapes reconstructed by DASH"></div>
+      <figcaption>Shapes reconstructed by DASH. Each shape is a CSG tree whose leaves are convex bodies formed by intersecting <span class="nobr">half-spaces.</span> The meshes are extracted from the DASH SDF by <span class="nobr">occupancy-based</span> dual contouring <span class="cite" data-cite="hwang2024odc"></span>.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap" id="viewer">
+    <h2>Interactive Results</h2>
+    <p class="lead narrow pc-only">Drag to rotate, scroll to zoom. The three views share one camera.<br>
+      <b class="live-name">GPU live</b> renders DASH on your GPU directly from its CSG tree (JSON), sphere tracing the SDF itself.</p>
+    <p class="lead narrow phone-only">Drag to rotate, scroll to zoom. The two views share one camera.</p>
+    <div data-fit="page"><div>
+    <div class="viewer-bar">
+      <div class="thumbs" id="thumbs"></div>
+      <div class="bar-right">
+        <button type="button" class="live-toggle" id="live-toggle" aria-pressed="false"
+                title="Render the DASH SDF itself on this device's GPU instead of its extracted mesh">GPU live</button>
+        <div class="mtabs" id="mtabs" role="tablist" aria-label="Baseline"></div>
+      </div>
+    </div>
+    </div></div>
+    <div class="viewers">
+      <div class="pane">
+        <div class="pane-label">GT</div>
+        <model-viewer id="mv-gt" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer>
+      </div>
+      <div class="pane">
+        <div class="pane-label">DASH <span id="dash-params"></span></div>
+        <model-viewer id="mv-dash" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer>
+        <canvas id="dash-live" class="live" hidden></canvas>
+        <div class="pane-fps" id="dash-fps" hidden></div>
+        <div class="live-loading" id="live-loading" hidden><span class="spin"></span>Building the GPU shader…</div>
+        <div class="live-steps" id="live-steps-box" hidden>
+          <span>Performance</span>
+          <input type="range" id="live-steps" min="120" max="1000" step="10" value="300"
+                 title="Sphere-tracing steps per pixel" aria-label="Sphere-tracing steps per pixel">
+          <span>Quality</span>
+          <select id="live-backend" aria-label="Renderer">
+            <option value="webgpu">WebGPU</option>
+            <option value="webgl2">WebGL2</option>
+          </select>
+        </div>
+      </div>
+      <div class="pane">
+        <div class="pane-label"><span id="base-name"></span> <span id="base-params"></span></div>
+        <model-viewer id="mv-base" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Method</h2>
+    <figure>
+      <img loading="lazy" src="static/img/pipeline.png" alt="Pipeline overview">
+      <figcaption>Overview of our pipeline. The convex hull of the input mesh forms the root solid, and each residual is decomposed by LCD <span class="cite" data-cite="yang2026convex"></span> into bodies that alternate between voids and solids with increasing depth. The tree is then fitted and simplified. Bottom shows the same pipeline on a mesh with part labels.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap" id="video">
+    <h2>Pipeline Walkthrough</h2>
+    <div class="vplayer" id="vplayer">
+      <video id="walk" muted loop playsinline preload="metadata" poster="static/video/suppl_poster.jpg">
+        <source src="static/video/suppl_video.mp4" type="video/mp4">
+      </video>
+      <div class="vctl">
+        <button type="button" class="vplay" id="vplay" aria-label="Play"></button>
+        <div class="vbar" id="vbar" role="slider" aria-label="Seek" tabindex="0"><div class="vfill" id="vfill"></div></div>
+      </div>
+    </div>
+    <div class="vchapters" id="vchapters">
+      <button type="button" data-t="0">Without part label</button>
+      <button type="button" data-t="32">With part label</button>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Quantitative Comparison</h2>
+    <p class="lead narrow"># params: number of parameters. IoU: volumetric IoU (10<sup>6</sup> points). CD: <span class="nobr">Chamfer-L<sub>1</sub>.</span><br class="wide-br"> The number of objects included in each average is in parentheses.</p>
+    <div class="table-scroll" data-fit="content">
+      <table class="results">
+        <thead>
+          <tr><th rowspan="2">Method</th><th colspan="3">V-HACD <span class="cite" data-cite="mamou2016volumetric"></span> (53)</th><th colspan="3">DexYCB <span class="cite" data-cite="chao2021dexycb"></span> (20)</th><th colspan="3">OakInk <span class="cite" data-cite="oakink"></span> (84)</th><th colspan="3">OakInk2 <span class="cite" data-cite="oakink2"></span> (98)</th></tr>
+          <tr><th># params</th><th>IoU&uarr;</th><th>CD&darr;</th><th># params</th><th>IoU&uarr;</th><th>CD&darr;</th><th># params</th><th>IoU&uarr;</th><th>CD&darr;</th><th># params</th><th>IoU&uarr;</th><th>CD&darr;</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>SuperFit <span class="cite" data-cite="superfit"></span></td><td><b>192.6</b></td><td>0.9111</td><td>0.0846</td><td><b>161.0</b></td><td>0.9359</td><td>0.0541</td><td><b>140.8</b></td><td>0.9373</td><td>0.0451</td><td><b>126.8</b></td><td>0.8651</td><td>0.0731</td></tr>
+          <tr><td>MP <span class="cite" data-cite="liu2023marching"></span></td><td>346.8</td><td>0.8995</td><td>0.0688</td><td>187.0</td><td>0.9018</td><td>0.0907</td><td>435.3</td><td>0.8800</td><td>0.0862</td><td>561.9</td><td>0.7607</td><td>0.1639</td></tr>
+          <tr><td>LCD <span class="cite" data-cite="yang2026convex"></span></td><td>23930.1</td><td>0.9166</td><td>0.0550</td><td>49140.2</td><td>0.9124</td><td>0.0688</td><td>76782.9</td><td>0.8657</td><td>0.0575</td><td>17627.3</td><td>0.7579</td><td>0.0678</td></tr>
+          <tr><td>CoACD <span class="cite" data-cite="wei2022coacd"></span></td><td>15739.5</td><td>0.9295</td><td>0.0489</td><td>45679.2</td><td>0.9385</td><td>0.0476</td><td>56543.0</td><td>0.9088</td><td>0.0463</td><td>5490.8</td><td>0.8111</td><td>0.0584</td></tr>
+          <tr class="ours"><td>DASH (Ours)</td><td>557.8</td><td><b>0.9691</b></td><td><b>0.0336</b></td><td>378.2</td><td><b>0.9709</b></td><td><b>0.0379</b></td><td>413.8</td><td><b>0.9745</b></td><td><b>0.0306</b></td><td>448.9</td><td><b>0.9439</b></td><td><b>0.0330</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Qualitative Comparison</h2>
+    <p class="lead narrow">The number below each result is the number of parameters.</p>
+    <div class="qtabs" role="tablist" aria-label="Dataset" id="qtabs"></div>
+    <div id="qpanels"></div>
+  </section>
+
+  <section class="wrap">
+    <h2>Applications</h2>
+
+    <h3>Physics simulation</h3>
+    <p>Since DASH provides an analytic SDF, it can be used in physics engines through their existing SDF collision interfaces.</p>
+    <p class="fig-note">Reconstructions falling onto a floor under gravity in MuJoCo <span class="cite" data-cite="todorov2012mujoco"></span> (left: 17 objects, right: 38 objects)</p>
+    <div class="sim-grid">
+      <div class="vplayer sim"><video src="static/video/gravity.mp4" muted loop playsinline preload="none" aria-label="17-object drop"></video>
+        <div class="vctl"><button type="button" class="vplay" aria-label="Play"></button>
+          <div class="vbar" role="slider" aria-label="Seek" tabindex="0"><div class="vfill"></div></div></div></div>
+      <div class="vplayer sim"><video src="static/video/gravity_38.mp4" muted loop playsinline preload="none" aria-label="38-object drop"></video>
+        <div class="vctl"><button type="button" class="vplay" aria-label="Play"></button>
+          <div class="vbar" role="slider" aria-label="Seek" tabindex="0"><div class="vfill"></div></div></div></div>
+    </div>
+    <p class="fig-note">Two pairs that start interpenetrating and are pushed apart by the contact forces, without gravity</p>
+    <div class="sim-grid">
+      <div class="vplayer sim" data-autoplay="false"><video src="static/video/pen_bunny.mp4" muted playsinline preload="none" aria-label="Hand and bunny separation"></video>
+        <div class="vctl"><button type="button" class="vplay" aria-label="Play"></button>
+          <div class="vbar" role="slider" aria-label="Seek" tabindex="0"><div class="vfill"></div></div></div></div>
+      <div class="vplayer sim" data-autoplay="false"><video src="static/video/pen_casting.mp4" muted playsinline preload="none" aria-label="Hand and casting separation"></video>
+        <div class="vctl"><button type="button" class="vplay" aria-label="Play"></button>
+          <div class="vbar" role="slider" aria-label="Seek" tabindex="0"><div class="vfill"></div></div></div></div>
+    </div>
+
+    <div class="app-2col">
+    <div class="app-col">
+    <h3>Noisy mesh smoothing</h3>
+    <p>Each body of DASH is the intersection of a small number of half-spaces, so fitting DASH to a noisy mesh yields a smoothed reconstruction.</p>
+    <p class="fig-note">Ground truth and noisy meshes</p>
+    <div class="row4">
+      <figure><img loading="lazy" src="static/img/app/noisy/gt.png" alt=""><figcaption>GT (&sigma;=0)</figcaption></figure>
+      <figure><img loading="lazy" src="static/img/app/noisy/noisy_0.02.png" alt=""><figcaption>&sigma;=0.02</figcaption></figure>
+      <figure><img loading="lazy" src="static/img/app/noisy/noisy_0.06.png" alt=""><figcaption>&sigma;=0.06</figcaption></figure>
+      <figure><img loading="lazy" src="static/img/app/noisy/noisy_0.10.png" alt=""><figcaption>&sigma;=0.10</figcaption></figure>
+    </div>
+    <p class="fig-note">Our reconstructions <span class="keep">(# params / IoU / CD against the clean mesh)</span></p>
+    <div class="row4">
+      <figure><img loading="lazy" src="static/img/app/noisy/recon_gt.png" alt=""><figcaption>601 / 0.9892 / 0.0354</figcaption></figure>
+      <figure><img loading="lazy" src="static/img/app/noisy/recon_0.02.png" alt=""><figcaption>622 / 0.9892 / 0.0352</figcaption></figure>
+      <figure><img loading="lazy" src="static/img/app/noisy/recon_0.06.png" alt=""><figcaption>513 / 0.9863 / 0.0363</figcaption></figure>
+      <figure><img loading="lazy" src="static/img/app/noisy/recon_0.10.png" alt=""><figcaption>517 / 0.9819 / 0.0366</figcaption></figure>
+    </div>
+    </div>
+
+    <div class="app-col">
+    <h3>CSG editing</h3>
+    <p>DASH represents a shape as a CSG tree of half-spaces, so its reconstructions can be edited directly through Boolean operations on their trees.</p>
+    <p class="fig-note">The earbuds inserted into the case at increasing depths</p>
+    <div class="row4 csg">
+      <figure><img loading="lazy" src="static/img/app/airpod/solid_0p00_rgba.png" alt=""></figure>
+      <figure><img loading="lazy" src="static/img/app/airpod/solid_0p25_rgba.png" alt=""></figure>
+      <figure><img loading="lazy" src="static/img/app/airpod/solid_0p50_rgba.png" alt=""></figure>
+      <figure><img loading="lazy" src="static/img/app/airpod/solid_0p75_rgba.png" alt=""></figure>
+    </div>
+    <p class="fig-note">The case obtained by subtracting the earbuds, updated without meshing or voxelization</p>
+    <div class="row4 csg">
+      <figure><img loading="lazy" src="static/img/app/airpod/nobud_0p00_rgba.png" alt=""></figure>
+      <figure><img loading="lazy" src="static/img/app/airpod/nobud_0p25_rgba.png" alt=""></figure>
+      <figure><img loading="lazy" src="static/img/app/airpod/nobud_0p50_rgba.png" alt=""></figure>
+      <figure><img loading="lazy" src="static/img/app/airpod/nobud_0p75_rgba.png" alt=""></figure>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="wedit">
+    <h2>Weight-Space Programming</h2>
+    <p class="lead narrow">Since the tree structure and parameters of DASH are stored in JSON, weight-space programming <span class="cite" data-cite="takehi2026weightspace"></span> through an AI agent is straightforward. Claude edits the DASH trees directly in their JSON, reading only the rendered PNGs, without gradient-based optimization.</p>
+    <div data-fit="page"><div>
+    <div class="viewer-bar">
+      <div class="thumbs" id="wthumbs"></div>
+    </div>
+    </div></div>
+    <div class="viewers v4" id="wviews">
+      <div class="pane"><div class="pane-label">GT</div>
+        <model-viewer data-k="gt" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer></div>
+      <div class="pane"><div class="pane-label">Original</div>
+        <model-viewer data-k="orig" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer></div>
+      <div class="pane"><div class="pane-label">Claude edited</div>
+        <model-viewer data-k="edit" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer></div>
+      <div class="pane"><div class="pane-label">Edited + refit 10k</div>
+        <model-viewer data-k="refit" camera-controls disable-pan interaction-prompt="none" shadow-intensity="0.6"
+                      exposure="1.0" environment-image="neutral"></model-viewer></div>
+    </div>
+  </section>
+
+  <section class="wrap narrow" id="citation">
+    <h2>Citation</h2>
+    <div class="cite-box">
+      <pre id="bibtex">@misc{dash,
+  title  = {Compact {CSG} Abstraction of {3D} Shapes with Differentiable Half-Space Primitives},
+  author = {Kim, Jiyeop and Choi, Byeonggyeol and Lim, Jongwoo}
+}</pre>
+      <button type="button" id="bibtex-copy">Copy</button>
+    </div>
+  </section>
+
+  <section class="wrap narrow" id="references">
+    <h2>References</h2>
+    <ol class="refs" id="refs"></ol>
+  </section>
+</main>
+
+<script src="static/js/live.js"></script>
+<script src="static/js/live_gpu.js"></script>
+<script src="static/js/main.js"></script>
+<script src="static/js/cites.js"></script>
+<script src="static/js/teaser.js"></script>
+</body>
+</html>

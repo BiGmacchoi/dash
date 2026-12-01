@@ -1,0 +1,975 @@
+{
+ "datasets": [
+  {
+   "key": "v-hacd",
+   "name": "V-HACD",
+   "centres": [
+    0.0582,
+    0.1189,
+    0.1916,
+    0.2688,
+    0.3244,
+    0.4053,
+    0.5082,
+    0.604,
+    0.6993,
+    0.7709,
+    0.8388,
+    0.9109,
+    0.9583
+   ],
+   "sets": [
+    [
+     {
+      "obj": "Hand1",
+      "cells": {
+       "SuperFit": "v-hacd/Hand1_SuperFit.webp",
+       "MP": "v-hacd/Hand1_MP.webp",
+       "LCD": "v-hacd/Hand1_LCD.webp",
+       "CoACD": "v-hacd/Hand1_CoACD.webp",
+       "DASH": "v-hacd/Hand1_DASH.webp",
+       "GT": "v-hacd/Hand1_GT.webp"
+      },
+      "params": {
+       "SuperFit": 254,
+       "MP": 253,
+       "LCD": 33027,
+       "CoACD": 38265,
+       "DASH": 610
+      }
+     },
+     {
+      "obj": "sword",
+      "cells": {
+       "SuperFit": "v-hacd/sword_SuperFit.webp",
+       "MP": "v-hacd/sword_MP.webp",
+       "LCD": "v-hacd/sword_LCD.webp",
+       "CoACD": "v-hacd/sword_CoACD.webp",
+       "DASH": "v-hacd/sword_DASH.webp",
+       "GT": "v-hacd/sword_GT.webp"
+      },
+      "params": {
+       "SuperFit": 134,
+       "MP": 99,
+       "LCD": 24474,
+       "CoACD": 15396,
+       "DASH": 374
+      }
+     },
+     {
+      "obj": "casting",
+      "cells": {
+       "SuperFit": "v-hacd/casting_SuperFit.webp",
+       "MP": "v-hacd/casting_MP.webp",
+       "LCD": "v-hacd/casting_LCD.webp",
+       "CoACD": "v-hacd/casting_CoACD.webp",
+       "DASH": "v-hacd/casting_DASH.webp",
+       "GT": "v-hacd/casting_GT.webp"
+      },
+      "params": {
+       "SuperFit": 359,
+       "MP": 891,
+       "LCD": 19062,
+       "CoACD": 8796,
+       "DASH": 997
+      }
+     },
+     {
+      "obj": "dancer2",
+      "cells": {
+       "SuperFit": "v-hacd/dancer2_SuperFit.webp",
+       "MP": "v-hacd/dancer2_MP.webp",
+       "LCD": "v-hacd/dancer2_LCD.webp",
+       "CoACD": "v-hacd/dancer2_CoACD.webp",
+       "DASH": "v-hacd/dancer2_DASH.webp",
+       "GT": "v-hacd/dancer2_GT.webp"
+      },
+      "params": {
+       "SuperFit": 149,
+       "MP": 77,
+       "LCD": 26442,
+       "CoACD": 17151,
+       "DASH": 682
+      }
+     },
+     {
+      "obj": "venus",
+      "cells": {
+       "SuperFit": "v-hacd/venus_SuperFit.webp",
+       "MP": "v-hacd/venus_MP.webp",
+       "LCD": "v-hacd/venus_LCD.webp",
+       "CoACD": "v-hacd/venus_CoACD.webp",
+       "DASH": "v-hacd/venus_DASH.webp",
+       "GT": "v-hacd/venus_GT.webp"
+      },
+      "params": {
+       "SuperFit": 194,
+       "MP": 231,
+       "LCD": 14226,
+       "CoACD": 3759,
+       "DASH": 598
+      }
+     },
+     {
+      "obj": "Teapot",
+      "cells": {
+       "SuperFit": "v-hacd/Teapot_SuperFit.webp",
+       "MP": "v-hacd/Teapot_MP.webp",
+       "LCD": "v-hacd/Teapot_LCD.webp",
+       "CoACD": "v-hacd/Teapot_CoACD.webp",
+       "DASH": "v-hacd/Teapot_DASH.webp",
+       "GT": "v-hacd/Teapot_GT.webp"
+      },
+      "params": {
+       "SuperFit": 284,
+       "MP": 660,
+       "LCD": 63675,
+       "CoACD": 39513,
+       "DASH": 1274
+      }
+     },
+     {
+      "obj": "elephant",
+      "cells": {
+       "SuperFit": "v-hacd/elephant_SuperFit.webp",
+       "MP": "v-hacd/elephant_MP.webp",
+       "LCD": "v-hacd/elephant_LCD.webp",
+       "CoACD": "v-hacd/elephant_CoACD.webp",
+       "DASH": "v-hacd/elephant_DASH.webp",
+       "GT": "v-hacd/elephant_GT.webp"
+      },
+      "params": {
+       "SuperFit": 209,
+       "MP": 385,
+       "LCD": 60759,
+       "CoACD": 49689,
+       "DASH": 1079
+      }
+     },
+     {
+      "obj": "fish",
+      "cells": {
+       "SuperFit": "v-hacd/fish_SuperFit.webp",
+       "MP": "v-hacd/fish_MP.webp",
+       "LCD": "v-hacd/fish_LCD.webp",
+       "CoACD": "v-hacd/fish_CoACD.webp",
+       "DASH": "v-hacd/fish_DASH.webp",
+       "GT": "v-hacd/fish_GT.webp"
+      },
+      "params": {
+       "SuperFit": 239,
+       "MP": 198,
+       "LCD": 18876,
+       "CoACD": 12096,
+       "DASH": 243
+      }
+     },
+     {
+      "obj": "genus3",
+      "cells": {
+       "SuperFit": "v-hacd/genus3_SuperFit.webp",
+       "MP": "v-hacd/genus3_MP.webp",
+       "LCD": "v-hacd/genus3_LCD.webp",
+       "CoACD": "v-hacd/genus3_CoACD.webp",
+       "DASH": "v-hacd/genus3_DASH.webp",
+       "GT": "v-hacd/genus3_GT.webp"
+      },
+      "params": {
+       "SuperFit": 194,
+       "MP": 572,
+       "LCD": 47475,
+       "CoACD": 19725,
+       "DASH": 467
+      }
+     },
+     {
+      "obj": "greek_sculpture",
+      "cells": {
+       "SuperFit": "v-hacd/greek_sculpture_SuperFit.webp",
+       "MP": "v-hacd/greek_sculpture_MP.webp",
+       "LCD": "v-hacd/greek_sculpture_LCD.webp",
+       "CoACD": "v-hacd/greek_sculpture_CoACD.webp",
+       "DASH": "v-hacd/greek_sculpture_DASH.webp",
+       "GT": "v-hacd/greek_sculpture_GT.webp"
+      },
+      "params": {
+       "SuperFit": 74,
+       "MP": 363,
+       "LCD": 21759,
+       "CoACD": 26325,
+       "DASH": 777
+      }
+     },
+     {
+      "obj": "test2",
+      "cells": {
+       "SuperFit": "v-hacd/test2_SuperFit.webp",
+       "MP": "v-hacd/test2_MP.webp",
+       "LCD": "v-hacd/test2_LCD.webp",
+       "CoACD": "v-hacd/test2_CoACD.webp",
+       "DASH": "v-hacd/test2_DASH.webp",
+       "GT": "v-hacd/test2_GT.webp"
+      },
+      "params": {
+       "SuperFit": 179,
+       "MP": 473,
+       "LCD": 3876,
+       "CoACD": 453,
+       "DASH": 83
+      }
+     },
+     {
+      "obj": "monk",
+      "cells": {
+       "SuperFit": "v-hacd/monk_SuperFit.webp",
+       "MP": "v-hacd/monk_MP.webp",
+       "LCD": "v-hacd/monk_LCD.webp",
+       "CoACD": "v-hacd/monk_CoACD.webp",
+       "DASH": "v-hacd/monk_DASH.webp",
+       "GT": "v-hacd/monk_GT.webp"
+      },
+      "params": {
+       "SuperFit": 59,
+       "MP": 253,
+       "LCD": 12474,
+       "CoACD": 16062,
+       "DASH": 846
+      }
+     },
+     {
+      "obj": "rabbit",
+      "cells": {
+       "SuperFit": "v-hacd/rabbit_SuperFit.webp",
+       "MP": "v-hacd/rabbit_MP.webp",
+       "LCD": "v-hacd/rabbit_LCD.webp",
+       "CoACD": "v-hacd/rabbit_CoACD.webp",
+       "DASH": "v-hacd/rabbit_DASH.webp",
+       "GT": "v-hacd/rabbit_GT.webp"
+      },
+      "params": {
+       "SuperFit": 194,
+       "MP": 220,
+       "LCD": 40830,
+       "CoACD": 38049,
+       "DASH": 508
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "key": "dexycb",
+   "name": "DexYCB",
+   "centres": [
+    0.0391,
+    0.1298,
+    0.2049,
+    0.26,
+    0.3285,
+    0.4078,
+    0.501,
+    0.6035,
+    0.706,
+    0.7848,
+    0.8465,
+    0.9258,
+    0.9856
+   ],
+   "sets": [
+    [
+     {
+      "obj": "dex_003_cracker_box",
+      "cells": {
+       "SuperFit": "dexycb/dex_003_cracker_box_SuperFit.webp",
+       "MP": "dexycb/dex_003_cracker_box_MP.webp",
+       "LCD": "dexycb/dex_003_cracker_box_LCD.webp",
+       "CoACD": "dexycb/dex_003_cracker_box_CoACD.webp",
+       "DASH": "dexycb/dex_003_cracker_box_DASH.webp",
+       "GT": "dexycb/dex_003_cracker_box_GT.webp"
+      },
+      "params": {
+       "SuperFit": 104,
+       "MP": 121,
+       "LCD": 7806,
+       "CoACD": 10581,
+       "DASH": 96
+      }
+     },
+     {
+      "obj": "dex_035_power_drill",
+      "cells": {
+       "SuperFit": "dexycb/dex_035_power_drill_SuperFit.webp",
+       "MP": "dexycb/dex_035_power_drill_MP.webp",
+       "LCD": "dexycb/dex_035_power_drill_LCD.webp",
+       "CoACD": "dexycb/dex_035_power_drill_CoACD.webp",
+       "DASH": "dexycb/dex_035_power_drill_DASH.webp",
+       "GT": "dexycb/dex_035_power_drill_GT.webp"
+      },
+      "params": {
+       "SuperFit": 254,
+       "MP": 209,
+       "LCD": 66618,
+       "CoACD": 65805,
+       "DASH": 606
+      }
+     },
+     {
+      "obj": "dex_021_bleach_cleanser",
+      "cells": {
+       "SuperFit": "dexycb/dex_021_bleach_cleanser_SuperFit.webp",
+       "MP": "dexycb/dex_021_bleach_cleanser_MP.webp",
+       "LCD": "dexycb/dex_021_bleach_cleanser_LCD.webp",
+       "CoACD": "dexycb/dex_021_bleach_cleanser_CoACD.webp",
+       "DASH": "dexycb/dex_021_bleach_cleanser_DASH.webp",
+       "GT": "dexycb/dex_021_bleach_cleanser_GT.webp"
+      },
+      "params": {
+       "SuperFit": 134,
+       "MP": 99,
+       "LCD": 110205,
+       "CoACD": 106044,
+       "DASH": 176
+      }
+     },
+     {
+      "obj": "dex_037_scissors",
+      "cells": {
+       "SuperFit": "dexycb/dex_037_scissors_SuperFit.webp",
+       "MP": "dexycb/dex_037_scissors_MP.webp",
+       "LCD": "dexycb/dex_037_scissors_LCD.webp",
+       "CoACD": "dexycb/dex_037_scissors_CoACD.webp",
+       "DASH": "dexycb/dex_037_scissors_DASH.webp",
+       "GT": "dexycb/dex_037_scissors_GT.webp"
+      },
+      "params": {
+       "SuperFit": 209,
+       "MP": 165,
+       "LCD": 87765,
+       "CoACD": 90486,
+       "DASH": 540
+      }
+     },
+     {
+      "obj": "dex_051_large_clamp",
+      "cells": {
+       "SuperFit": "dexycb/dex_051_large_clamp_SuperFit.webp",
+       "MP": "dexycb/dex_051_large_clamp_MP.webp",
+       "LCD": "dexycb/dex_051_large_clamp_LCD.webp",
+       "CoACD": "dexycb/dex_051_large_clamp_CoACD.webp",
+       "DASH": "dexycb/dex_051_large_clamp_DASH.webp",
+       "GT": "dexycb/dex_051_large_clamp_GT.webp"
+      },
+      "params": {
+       "SuperFit": 464,
+       "MP": 473,
+       "LCD": 52797,
+       "CoACD": 49992,
+       "DASH": 1375
+      }
+     },
+     {
+      "obj": "dex_052_extra_large_clamp",
+      "cells": {
+       "SuperFit": "dexycb/dex_052_extra_large_clamp_SuperFit.webp",
+       "MP": "dexycb/dex_052_extra_large_clamp_MP.webp",
+       "LCD": "dexycb/dex_052_extra_large_clamp_LCD.webp",
+       "CoACD": "dexycb/dex_052_extra_large_clamp_CoACD.webp",
+       "DASH": "dexycb/dex_052_extra_large_clamp_DASH.webp",
+       "GT": "dexycb/dex_052_extra_large_clamp_GT.webp"
+      },
+      "params": {
+       "SuperFit": 314,
+       "MP": 319,
+       "LCD": 45093,
+       "CoACD": 42126,
+       "DASH": 1228
+      }
+     },
+     {
+      "obj": "dex_025_mug",
+      "cells": {
+       "SuperFit": "dexycb/dex_025_mug_SuperFit.webp",
+       "MP": "dexycb/dex_025_mug_MP.webp",
+       "LCD": "dexycb/dex_025_mug_LCD.webp",
+       "CoACD": "dexycb/dex_025_mug_CoACD.webp",
+       "DASH": "dexycb/dex_025_mug_DASH.webp",
+       "GT": "dexycb/dex_025_mug_GT.webp"
+      },
+      "params": {
+       "SuperFit": 314,
+       "MP": 517,
+       "LCD": 42003,
+       "CoACD": 38214,
+       "DASH": 1103
+      }
+     },
+     {
+      "obj": "dex_007_tuna_fish_can",
+      "cells": {
+       "SuperFit": "dexycb/dex_007_tuna_fish_can_SuperFit.webp",
+       "MP": "dexycb/dex_007_tuna_fish_can_MP.webp",
+       "LCD": "dexycb/dex_007_tuna_fish_can_LCD.webp",
+       "CoACD": "dexycb/dex_007_tuna_fish_can_CoACD.webp",
+       "DASH": "dexycb/dex_007_tuna_fish_can_DASH.webp",
+       "GT": "dexycb/dex_007_tuna_fish_can_GT.webp"
+      },
+      "params": {
+       "SuperFit": 149,
+       "MP": 253,
+       "LCD": 18429,
+       "CoACD": 31464,
+       "DASH": 451
+      }
+     },
+     {
+      "obj": "dex_019_pitcher_base",
+      "cells": {
+       "SuperFit": "dexycb/dex_019_pitcher_base_SuperFit.webp",
+       "MP": "dexycb/dex_019_pitcher_base_MP.webp",
+       "LCD": "dexycb/dex_019_pitcher_base_LCD.webp",
+       "CoACD": "dexycb/dex_019_pitcher_base_CoACD.webp",
+       "DASH": "dexycb/dex_019_pitcher_base_DASH.webp",
+       "GT": "dexycb/dex_019_pitcher_base_GT.webp"
+      },
+      "params": {
+       "SuperFit": 134,
+       "MP": 242,
+       "LCD": 72195,
+       "CoACD": 74820,
+       "DASH": 392
+      }
+     },
+     {
+      "obj": "dex_006_mustard_bottle",
+      "cells": {
+       "SuperFit": "dexycb/dex_006_mustard_bottle_SuperFit.webp",
+       "MP": "dexycb/dex_006_mustard_bottle_MP.webp",
+       "LCD": "dexycb/dex_006_mustard_bottle_LCD.webp",
+       "CoACD": "dexycb/dex_006_mustard_bottle_CoACD.webp",
+       "DASH": "dexycb/dex_006_mustard_bottle_DASH.webp",
+       "GT": "dexycb/dex_006_mustard_bottle_GT.webp"
+      },
+      "params": {
+       "SuperFit": 119,
+       "MP": 132,
+       "LCD": 125409,
+       "CoACD": 108474,
+       "DASH": 286
+      }
+     },
+     {
+      "obj": "dex_011_banana",
+      "cells": {
+       "SuperFit": "dexycb/dex_011_banana_SuperFit.webp",
+       "MP": "dexycb/dex_011_banana_MP.webp",
+       "LCD": "dexycb/dex_011_banana_LCD.webp",
+       "CoACD": "dexycb/dex_011_banana_CoACD.webp",
+       "DASH": "dexycb/dex_011_banana_DASH.webp",
+       "GT": "dexycb/dex_011_banana_GT.webp"
+      },
+      "params": {
+       "SuperFit": 74,
+       "MP": 88,
+       "LCD": 114372,
+       "CoACD": 99846,
+       "DASH": 181
+      }
+     },
+     {
+      "obj": "dex_061_foam_brick",
+      "cells": {
+       "SuperFit": "dexycb/dex_061_foam_brick_SuperFit.webp",
+       "MP": "dexycb/dex_061_foam_brick_MP.webp",
+       "LCD": "dexycb/dex_061_foam_brick_LCD.webp",
+       "CoACD": "dexycb/dex_061_foam_brick_CoACD.webp",
+       "DASH": "dexycb/dex_061_foam_brick_DASH.webp",
+       "GT": "dexycb/dex_061_foam_brick_GT.webp"
+      },
+      "params": {
+       "SuperFit": 119,
+       "MP": 297,
+       "LCD": 11283,
+       "CoACD": 14097,
+       "DASH": 115
+      }
+     },
+     {
+      "obj": "dex_040_large_marker",
+      "cells": {
+       "SuperFit": "dexycb/dex_040_large_marker_SuperFit.webp",
+       "MP": "dexycb/dex_040_large_marker_MP.webp",
+       "LCD": "dexycb/dex_040_large_marker_LCD.webp",
+       "CoACD": "dexycb/dex_040_large_marker_CoACD.webp",
+       "DASH": "dexycb/dex_040_large_marker_DASH.webp",
+       "GT": "dexycb/dex_040_large_marker_GT.webp"
+      },
+      "params": {
+       "SuperFit": 74,
+       "MP": 88,
+       "LCD": 32232,
+       "CoACD": 25143,
+       "DASH": 102
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "key": "oakink",
+   "name": "OakInk",
+   "centres": [
+    0.0536,
+    0.1318,
+    0.2101,
+    0.2863,
+    0.3363,
+    0.4099,
+    0.5031,
+    0.5984,
+    0.7003,
+    0.8028,
+    0.9058,
+    0.9773
+   ],
+   "sets": [
+    [
+     {
+      "obj": "contactpose_fryingpan",
+      "cells": {
+       "SuperFit": "oakink/contactpose_fryingpan_SuperFit.webp",
+       "MP": "oakink/contactpose_fryingpan_MP.webp",
+       "LCD": "oakink/contactpose_fryingpan_LCD.webp",
+       "CoACD": "oakink/contactpose_fryingpan_CoACD.webp",
+       "DASH": "oakink/contactpose_fryingpan_DASH.webp",
+       "GT": "oakink/contactpose_fryingpan_GT.webp"
+      },
+      "params": {
+       "SuperFit": 134,
+       "MP": 33,
+       "LCD": 21480,
+       "CoACD": 10386,
+       "DASH": 606
+      }
+     },
+     {
+      "obj": "stanley_pincer",
+      "cells": {
+       "SuperFit": "oakink/stanley_pincer_SuperFit.webp",
+       "MP": "oakink/stanley_pincer_MP.webp",
+       "LCD": "oakink/stanley_pincer_LCD.webp",
+       "CoACD": "oakink/stanley_pincer_CoACD.webp",
+       "DASH": "oakink/stanley_pincer_DASH.webp",
+       "GT": "oakink/stanley_pincer_GT.webp"
+      },
+      "params": {
+       "SuperFit": 164,
+       "MP": 154,
+       "LCD": 101550,
+       "CoACD": 93915,
+       "DASH": 450
+      }
+     },
+     {
+      "obj": "contactpose_binoculars",
+      "cells": {
+       "SuperFit": "oakink/contactpose_binoculars_SuperFit.webp",
+       "MP": "oakink/contactpose_binoculars_MP.webp",
+       "LCD": "oakink/contactpose_binoculars_LCD.webp",
+       "CoACD": "oakink/contactpose_binoculars_CoACD.webp",
+       "DASH": "oakink/contactpose_binoculars_DASH.webp",
+       "GT": "oakink/contactpose_binoculars_GT.webp"
+      },
+      "params": {
+       "SuperFit": 224,
+       "MP": 330,
+       "LCD": 34836,
+       "CoACD": 28470,
+       "DASH": 685
+      }
+     },
+     {
+      "obj": "dispenser9",
+      "cells": {
+       "SuperFit": "oakink/dispenser9_SuperFit.webp",
+       "MP": "oakink/dispenser9_MP.webp",
+       "LCD": "oakink/dispenser9_LCD.webp",
+       "CoACD": "oakink/dispenser9_CoACD.webp",
+       "DASH": "oakink/dispenser9_DASH.webp",
+       "GT": "oakink/dispenser9_GT.webp"
+      },
+      "params": {
+       "SuperFit": 59,
+       "MP": 132,
+       "LCD": 58005,
+       "CoACD": 46377,
+       "DASH": 194
+      }
+     },
+     {
+      "obj": "dispenser1",
+      "cells": {
+       "SuperFit": "oakink/dispenser1_SuperFit.webp",
+       "MP": "oakink/dispenser1_MP.webp",
+       "LCD": "oakink/dispenser1_LCD.webp",
+       "CoACD": "oakink/dispenser1_CoACD.webp",
+       "DASH": "oakink/dispenser1_DASH.webp",
+       "GT": "oakink/dispenser1_GT.webp"
+      },
+      "params": {
+       "SuperFit": 149,
+       "MP": 176,
+       "LCD": 52269,
+       "CoACD": 43497,
+       "DASH": 151
+      }
+     },
+     {
+      "obj": "knife_s001",
+      "cells": {
+       "SuperFit": "oakink/knife_s001_SuperFit.webp",
+       "MP": "oakink/knife_s001_MP.webp",
+       "LCD": "oakink/knife_s001_LCD.webp",
+       "CoACD": "oakink/knife_s001_CoACD.webp",
+       "DASH": "oakink/knife_s001_DASH.webp",
+       "GT": "oakink/knife_s001_GT.webp"
+      },
+      "params": {
+       "SuperFit": 59,
+       "MP": 66,
+       "LCD": 32430,
+       "CoACD": 15579,
+       "DASH": 471
+      }
+     },
+     {
+      "obj": "mug_s006",
+      "cells": {
+       "SuperFit": "oakink/mug_s006_SuperFit.webp",
+       "MP": "oakink/mug_s006_MP.webp",
+       "LCD": "oakink/mug_s006_LCD.webp",
+       "CoACD": "oakink/mug_s006_CoACD.webp",
+       "DASH": "oakink/mug_s006_DASH.webp",
+       "GT": "oakink/mug_s006_GT.webp"
+      },
+      "params": {
+       "SuperFit": 284,
+       "MP": 2035,
+       "LCD": 54249,
+       "CoACD": 44799,
+       "DASH": 588
+      }
+     },
+     {
+      "obj": "mug_s010",
+      "cells": {
+       "SuperFit": "oakink/mug_s010_SuperFit.webp",
+       "MP": "oakink/mug_s010_MP.webp",
+       "LCD": "oakink/mug_s010_LCD.webp",
+       "CoACD": "oakink/mug_s010_CoACD.webp",
+       "DASH": "oakink/mug_s010_DASH.webp",
+       "GT": "oakink/mug_s010_GT.webp"
+      },
+      "params": {
+       "SuperFit": 179,
+       "MP": 715,
+       "LCD": 72132,
+       "CoACD": 55914,
+       "DASH": 519
+      }
+     },
+     {
+      "obj": "nikon_d610_camera",
+      "cells": {
+       "SuperFit": "oakink/nikon_d610_camera_SuperFit.webp",
+       "MP": "oakink/nikon_d610_camera_MP.webp",
+       "LCD": "oakink/nikon_d610_camera_LCD.webp",
+       "CoACD": "oakink/nikon_d610_camera_CoACD.webp",
+       "DASH": "oakink/nikon_d610_camera_DASH.webp",
+       "GT": "oakink/nikon_d610_camera_GT.webp"
+      },
+      "params": {
+       "SuperFit": 284,
+       "MP": 528,
+       "LCD": 144045,
+       "CoACD": 124716,
+       "DASH": 582
+      }
+     },
+     {
+      "obj": "mug_s004",
+      "cells": {
+       "SuperFit": "oakink/mug_s004_SuperFit.webp",
+       "MP": "oakink/mug_s004_MP.webp",
+       "LCD": "oakink/mug_s004_LCD.webp",
+       "CoACD": "oakink/mug_s004_CoACD.webp",
+       "DASH": "oakink/mug_s004_DASH.webp",
+       "GT": "oakink/mug_s004_GT.webp"
+      },
+      "params": {
+       "SuperFit": 179,
+       "MP": 1122,
+       "LCD": 65400,
+       "CoACD": 61755,
+       "DASH": 1150
+      }
+     },
+     {
+      "obj": "mug_s011",
+      "cells": {
+       "SuperFit": "oakink/mug_s011_SuperFit.webp",
+       "MP": "oakink/mug_s011_MP.webp",
+       "LCD": "oakink/mug_s011_LCD.webp",
+       "CoACD": "oakink/mug_s011_CoACD.webp",
+       "DASH": "oakink/mug_s011_DASH.webp",
+       "GT": "oakink/mug_s011_GT.webp"
+      },
+      "params": {
+       "SuperFit": 179,
+       "MP": 1155,
+       "LCD": 158334,
+       "CoACD": 109065,
+       "DASH": 1047
+      }
+     },
+     {
+      "obj": "stanley_pincer_large",
+      "cells": {
+       "SuperFit": "oakink/stanley_pincer_large_SuperFit.webp",
+       "MP": "oakink/stanley_pincer_large_MP.webp",
+       "LCD": "oakink/stanley_pincer_large_LCD.webp",
+       "CoACD": "oakink/stanley_pincer_large_CoACD.webp",
+       "DASH": "oakink/stanley_pincer_large_DASH.webp",
+       "GT": "oakink/stanley_pincer_large_GT.webp"
+      },
+      "params": {
+       "SuperFit": 209,
+       "MP": 176,
+       "LCD": 65376,
+       "CoACD": 61173,
+       "DASH": 631
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "key": "oakink2",
+   "name": "OakInk2",
+   "centres": [
+    0.0453,
+    0.1473,
+    0.2492,
+    0.3522,
+    0.4511,
+    0.5391,
+    0.6164,
+    0.7034,
+    0.8059,
+    0.9083,
+    0.9825
+   ],
+   "sets": [
+    [
+     {
+      "obj": "O02_0048_00001",
+      "cells": {
+       "SuperFit": "oakink2/O02_0048_00001_SuperFit.webp",
+       "MP": "oakink2/O02_0048_00001_MP.webp",
+       "LCD": "oakink2/O02_0048_00001_LCD.webp",
+       "CoACD": "oakink2/O02_0048_00001_CoACD.webp",
+       "DASH": "oakink2/O02_0048_00001_DASH.webp",
+       "GT": "oakink2/O02_0048_00001_GT.webp"
+      },
+      "params": {
+       "SuperFit": 224,
+       "MP": 319,
+       "LCD": 17112,
+       "CoACD": 6561,
+       "DASH": 760
+      }
+     },
+     {
+      "obj": "oak2_O02_0015_00010",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0015_00010_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0015_00010_MP.webp",
+       "LCD": "oakink2/oak2_O02_0015_00010_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0015_00010_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0015_00010_DASH.webp",
+       "GT": "oakink2/oak2_O02_0015_00010_GT.webp"
+      },
+      "params": {
+       "SuperFit": 194,
+       "MP": 836,
+       "LCD": 13251,
+       "CoACD": 6105,
+       "DASH": 652
+      }
+     },
+     {
+      "obj": "oak2_O02_0049_00001",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0049_00001_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0049_00001_MP.webp",
+       "LCD": "oakink2/oak2_O02_0049_00001_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0049_00001_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0049_00001_DASH.webp",
+       "GT": "oakink2/oak2_O02_0049_00001_GT.webp"
+      },
+      "params": {
+       "SuperFit": 149,
+       "MP": 341,
+       "LCD": 18663,
+       "CoACD": 4584,
+       "DASH": 248
+      }
+     },
+     {
+      "obj": "oak2_O02_0094_00001",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0094_00001_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0094_00001_MP.webp",
+       "LCD": "oakink2/oak2_O02_0094_00001_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0094_00001_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0094_00001_DASH.webp",
+       "GT": "oakink2/oak2_O02_0094_00001_GT.webp"
+      },
+      "params": {
+       "SuperFit": 74,
+       "MP": 154,
+       "LCD": 6009,
+       "CoACD": 2823,
+       "DASH": 183
+      }
+     },
+     {
+      "obj": "oak2_O02_0013_00005",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0013_00005_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0013_00005_MP.webp",
+       "LCD": "oakink2/oak2_O02_0013_00005_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0013_00005_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0013_00005_DASH.webp",
+       "GT": "oakink2/oak2_O02_0013_00005_GT.webp"
+      },
+      "params": {
+       "SuperFit": 329,
+       "MP": 1089,
+       "LCD": 34467,
+       "CoACD": 17289,
+       "DASH": 1893
+      }
+     },
+     {
+      "obj": "oak2_O02_0015_00002",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0015_00002_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0015_00002_MP.webp",
+       "LCD": "oakink2/oak2_O02_0015_00002_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0015_00002_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0015_00002_DASH.webp",
+       "GT": "oakink2/oak2_O02_0015_00002_GT.webp"
+      },
+      "params": {
+       "SuperFit": 254,
+       "MP": 396,
+       "LCD": 31896,
+       "CoACD": 12144,
+       "DASH": 1467
+      }
+     },
+     {
+      "obj": "oak2_O02_0015_00014",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0015_00014_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0015_00014_MP.webp",
+       "LCD": "oakink2/oak2_O02_0015_00014_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0015_00014_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0015_00014_DASH.webp",
+       "GT": "oakink2/oak2_O02_0015_00014_GT.webp"
+      },
+      "params": {
+       "SuperFit": 194,
+       "MP": 1199,
+       "LCD": 29982,
+       "CoACD": 10899,
+       "DASH": 1406
+      }
+     },
+     {
+      "obj": "oak2_O02_0013_00004",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0013_00004_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0013_00004_MP.webp",
+       "LCD": "oakink2/oak2_O02_0013_00004_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0013_00004_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0013_00004_DASH.webp",
+       "GT": "oakink2/oak2_O02_0013_00004_GT.webp"
+      },
+      "params": {
+       "SuperFit": 269,
+       "MP": 1892,
+       "LCD": 24522,
+       "CoACD": 13908,
+       "DASH": 1210
+      }
+     },
+     {
+      "obj": "oak2_O02_0045_00002",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0045_00002_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0045_00002_MP.webp",
+       "LCD": "oakink2/oak2_O02_0045_00002_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0045_00002_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0045_00002_DASH.webp",
+       "GT": "oakink2/oak2_O02_0045_00002_GT.webp"
+      },
+      "params": {
+       "SuperFit": 404,
+       "MP": 3047,
+       "LCD": 32028,
+       "CoACD": 13965,
+       "DASH": 1191
+      }
+     },
+     {
+      "obj": "oak2_O02_0015_00025",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0015_00025_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0015_00025_MP.webp",
+       "LCD": "oakink2/oak2_O02_0015_00025_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0015_00025_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0015_00025_DASH.webp",
+       "GT": "oakink2/oak2_O02_0015_00025_GT.webp"
+      },
+      "params": {
+       "SuperFit": 239,
+       "MP": 1089,
+       "LCD": 15951,
+       "CoACD": 6909,
+       "DASH": 1190
+      }
+     },
+     {
+      "obj": "oak2_O02_0204_00001",
+      "cells": {
+       "SuperFit": "oakink2/oak2_O02_0204_00001_SuperFit.webp",
+       "MP": "oakink2/oak2_O02_0204_00001_MP.webp",
+       "LCD": "oakink2/oak2_O02_0204_00001_LCD.webp",
+       "CoACD": "oakink2/oak2_O02_0204_00001_CoACD.webp",
+       "DASH": "oakink2/oak2_O02_0204_00001_DASH.webp",
+       "GT": "oakink2/oak2_O02_0204_00001_GT.webp"
+      },
+      "params": {
+       "SuperFit": 224,
+       "MP": 418,
+       "LCD": 21870,
+       "CoACD": 7326,
+       "DASH": 692
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}
